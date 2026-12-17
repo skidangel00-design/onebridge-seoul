@@ -10,13 +10,13 @@
 
 ```js
 window.ONEBRIDGE = {
-  lineId: "onebridge-seoul",   // LINE ID — 친구추가: https://line.me/ti/p/~onebridge-seoul
+  lineId: "@450vkjeg",         // LINE 공식계정 — 친구추가: https://line.me/R/ti/p/%40450vkjeg
   telegramId: "onebridge0001", // 텔레그램 사용자명 (@ 제외) — 연결됨: https://t.me/onebridge0001
   email: ""                    // 문의 수신 메일 주소 — 미개설, "준비 중" 표시
 };
 ```
 
-- LINE은 `onebridge-seoul`로 연결되어 있습니다. 친구추가 링크는 `https://line.me/ti/p/~onebridge-seoul`입니다.
+- LINE은 공식계정 `@450vkjeg`로 연결되어 있습니다. 친구추가 링크는 `https://line.me/R/ti/p/%40450vkjeg`입니다.
 - 이메일 주소를 채우면 그 칸이 "준비 중"에서 메일 연결로 바뀝니다. 그 전까지 양식은 입력 내용을 복사해 줍니다.
   (방문자에게 되지 않은 일을 약속하지 않기 위한 장치입니다.)
 - GitHub 화면에서 직접 고칠 경우 **`gh-pages` 브랜치**에서 고쳐야 사이트에 반영됩니다.
