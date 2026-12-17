@@ -79,7 +79,7 @@
     var lineId = String(cfg.lineId).trim();
     var lineHref = lineId.charAt(0) === "@"
       ? "https://page.line.me/" + encodeURIComponent(lineId.replace(/^@/, ""))
-      : "https://line.me/R/ti/p/~" + encodeURIComponent(lineId.replace(/^~/, ""));
+      : "https://line.me/ti/p/~" + encodeURIComponent(lineId.replace(/^~/, ""));
     fillChannel("line", lineHref, lineId);
   }
   if (cfg.telegramId) {
