@@ -90,6 +90,25 @@
     fillChannel("email", "mailto:" + cfg.email, cfg.email);
   }
 
+  /* ---------- "other languages" selector (English pages only) ---------- */
+  var trSel = document.querySelector(".tr-sel");
+  if (trSel) {
+    trSel.addEventListener("change", function () {
+      var code = trSel.value;
+      if (!code) return;
+      var host = location.hostname.replace(/^www\./, "");
+      if (code === "orig") {
+        clearTranslateCookie();
+        location.reload();
+        return;
+      }
+      var v = "/en/" + code;
+      document.cookie = "googtrans=" + v + ";path=/";
+      document.cookie = "googtrans=" + v + ";path=/;domain=." + host;
+      location.reload();
+    });
+  }
+
   /* ---------- enquiry form ---------- */
   if (!form) return;
 
