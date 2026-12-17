@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://skidangel00-design.github.io/onebridge/sitemap.xml
+Sitemap: https://skidangel00-design.github.io/onebridge-seoul/sitemap.xml

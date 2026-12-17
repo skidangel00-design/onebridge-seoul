@@ -6,6 +6,35 @@
   var cfg = window.ONEBRIDGE || {};
   var form = document.getElementById("enquiry");
 
+  /* ---------- translation cookie ----------
+     The language gate sets googtrans=/en/<lang> for visitors whose language has
+     no written page. Any page that must stay in its original language clears it. */
+  function clearTranslateCookie() {
+    var host = location.hostname;
+    var paths = ["/", location.pathname.replace(/[^/]*$/, "")];
+    var domains = ["", ";domain=" + host, ";domain=." + host.replace(/^www\./, "")];
+    var dead = "; expires=Thu, 01 Jan 1970 00:00:00 GMT";
+    for (var p = 0; p < paths.length; p++) {
+      for (var d = 0; d < domains.length; d++) {
+        document.cookie = "googtrans=" + dead + ";path=" + paths[p] + domains[d];
+      }
+    }
+  }
+
+  if (document.body && document.body.getAttribute("data-lang-keep") === "1") {
+    clearTranslateCookie();
+  }
+
+  /* ---------- remember a manual language choice ---------- */
+  var MANUAL_KEY = "ob-lang-manual";
+  var langLinks = document.querySelectorAll(".langs a, .doors a");
+  Array.prototype.forEach.call(langLinks, function (a) {
+    a.addEventListener("click", function () {
+      try { localStorage.setItem(MANUAL_KEY, "1"); } catch (e) {}
+      clearTranslateCookie();
+    });
+  });
+
   /* ---------- contact channels ---------- */
   function channel(name) {
     return document.querySelector('[data-ch="' + name + '"]');
