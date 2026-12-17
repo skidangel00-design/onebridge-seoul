@@ -25,6 +25,29 @@
     clearTranslateCookie();
   }
 
+  /* ---------- apply the translation asked for on the language gate ----------
+     The gate writes googtrans=/en/<lang>. The widget reads it on most browsers;
+     where it does not, we set the language selector ourselves. */
+  (function () {
+    var m = document.cookie.match(/(?:^|;\s*)googtrans=([^;]+)/);
+    if (!m) return;
+    var parts = decodeURIComponent(m[1]).split("/");
+    var target = parts[2] || "";
+    if (!target || target.slice(0, 2).toLowerCase() === "en") return;
+    var tries = 0;
+    var iv = setInterval(function () {
+      if (/translated/.test(document.documentElement.className)) { clearInterval(iv); return; }
+      var sel = document.querySelector(".goog-te-combo");
+      if (sel && sel.options.length > 1) {
+        sel.value = target;
+        sel.dispatchEvent(new Event("change"));
+        clearInterval(iv);
+        return;
+      }
+      if (++tries > 60) clearInterval(iv);
+    }, 250);
+  })();
+
   /* ---------- remember a manual language choice ---------- */
   var MANUAL_KEY = "ob-lang-manual";
   var langLinks = document.querySelectorAll(".langs a, .doors a");
