@@ -77,8 +77,9 @@
 
   if (cfg.lineId) {
     var lineId = String(cfg.lineId).trim();
+    // Official accounts use "@id" -> https://line.me/R/ti/p/%40id ; personal IDs use /ti/p/~id
     var lineHref = lineId.charAt(0) === "@"
-      ? "https://page.line.me/" + encodeURIComponent(lineId.replace(/^@/, ""))
+      ? "https://line.me/R/ti/p/" + encodeURIComponent(lineId)
       : "https://line.me/ti/p/~" + encodeURIComponent(lineId.replace(/^~/, ""));
     fillChannel("line", lineHref, lineId);
   }
