@@ -11,6 +11,6 @@
    ------------------------------------------------------------------ */
 window.ONEBRIDGE = {
   lineId: "",
-  telegramId: "",
+  telegramId: "onebridge0001",
   email: ""
 };
