@@ -405,7 +405,7 @@ a.ch-val:hover{border-bottom-color:var(--gold-2)}
 .fmark{font-family:var(--serif);font-size:27px;color:#F8F3E6;line-height:1;letter-spacing:.05em;display:block}
 .foot-brand p{font-size:12.8px;line-height:1.85;margin-top:14px;max-width:34ch;color:#9FA99F}
 .foot-col h4{font-family:var(--sans);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-2);margin-bottom:14px;font-weight:500}
-.foot-col li{margin-bottom:9px}
+.foot-col li{margin-bottom:9px;word-break:keep-all}
 .foot-col a{font-size:13px;color:var(--dark-2)}
 .foot-col a:hover{color:#F8F3E6}
 .foot-base{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;padding-top:18px;padding-bottom:26px;border-top:1px solid rgba(214,188,138,.22)}
