@@ -605,7 +605,8 @@ a.ch-val:hover{border-bottom-color:var(--gold-2)}
   .venue-gallery{grid-template-columns:1fr 1fr;gap:8px}
   .venue-gallery .vg-main{grid-column:1/-1}
   .venue-gallery figcaption{font-size:8.5px;letter-spacing:.1em;padding:22px 10px 7px}
-  .venue-gallery .vc-more{display:none}
+  .venue-gallery .vc-more{display:block;font-size:7.2px;letter-spacing:.04em}
+  .venue-gallery figcaption{gap:6px}
   .space-intro,.space-cta-in,.comfort-grid{grid-template-columns:1fr}
   .space-intro{gap:26px}
   .space-hero-fig img{aspect-ratio:4/3}
