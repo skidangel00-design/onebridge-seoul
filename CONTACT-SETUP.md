@@ -4,7 +4,7 @@
 저장소: https://github.com/skidangel00-design/onebridge-seoul
 배포: GitHub Pages 가 **`gh-pages` 브랜치**를 바라보고 있습니다. (`main` 과 내용은 동일)
 
-## 1. 문의 창구 연결 (한 파일만 고치면 4개 언어 전체 반영)
+## 1. 문의 창구 연결 (한 파일만 고치면 6개 언어 전체 반영)
 
 `assets/js/config.js`
 
@@ -30,8 +30,9 @@ window.ONEBRIDGE = {
 
 ## 3. 언어 자동 인식
 
-- `/` 는 방문자 휴대폰 언어를 읽어 `ja`·`ru`·`ko`·`en` 중 하나로 보냅니다.
-- 그 외 언어(중국어·베트남어·태국어·스페인어 등)는 `/en/` 으로 보내고 `googtrans` 쿠키 + Google 번역 위젯으로
+- `/` 는 방문자 휴대폰 언어를 읽어 `ja`·`ru`·`ko`·`en`·`zh-hans`·`zh-hant` 중 하나로 보냅니다.
+- 중국어는 `zh-CN`·`zh-SG` 등 간체 → `/zh-hans/`, `zh-TW`·`zh-HK`·`zh-MO` 등 번체 → `/zh-hant/`로 보냅니다.
+- 그 외 언어(베트남어·태국어·스페인어 등)는 `/en/` 으로 보내고 `googtrans` 쿠키 + Google 번역 위젯으로
   그 언어로 자동 번역되게 했습니다. 번역 상단 바는 CSS로 숨겼습니다.
 - 크롤러(Googlebot·Yandex 등)와 `?stay=1`, 수동 선택(`localStorage ob-lang-manual`)에는 리다이렉트하지 않습니다.
 - 영어 페이지 하단에 "Other languages" 선택 상자를 두어 직접 언어를 고를 수도 있습니다.
@@ -40,6 +41,6 @@ window.ONEBRIDGE = {
 ## 4. 앞으로 문의 창구가 열리면
 
 1. `config.js`의 `lineId` · `email`을 채우면 그 칸이 "준비 중"에서 바로 연결 상태로 바뀝니다.
-2. 4개 언어 문구는 `c_en.py` · `c_ja.py` · `c_ru.py` · `c_ko.py`를 고친 뒤 `python3 build.py`로 한 번에 다시 만듭니다.
+2. 6개 언어 문구는 `c_en.py` · `c_ja.py` · `c_ru.py` · `c_ko.py` · `c_zh_hans.py` · `c_zh_hant.py`를 고친 뒤 `python3 build.py`로 한 번에 다시 만듭니다.
 3. 로고·파비콘·공유 썸네일은 `src_img/onebridge-logo.png`(확정 로고)에서 빌드할 때 자동으로 만들어집니다.
 4. 받은 편지함이 열리면 문의 폼으로 들어온 내용이 그 주소로 접수됩니다.
