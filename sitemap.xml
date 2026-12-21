@@ -49,6 +49,12 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://skidangel00-design.github.io/onebridge-seoul/th/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://skidangel00-design.github.io/onebridge-seoul/en/guide/stay/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -170,6 +176,24 @@
   </url>
   <url>
     <loc>https://skidangel00-design.github.io/onebridge-seoul/fr/guide/aftercare/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://skidangel00-design.github.io/onebridge-seoul/th/guide/stay/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://skidangel00-design.github.io/onebridge-seoul/th/guide/entry/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://skidangel00-design.github.io/onebridge-seoul/th/guide/aftercare/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -427,6 +451,42 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://skidangel00-design.github.io/onebridge-seoul/th/space/lobby/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://skidangel00-design.github.io/onebridge-seoul/th/space/lounge/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://skidangel00-design.github.io/onebridge-seoul/th/space/treatment/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://skidangel00-design.github.io/onebridge-seoul/th/space/consult/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://skidangel00-design.github.io/onebridge-seoul/th/space/corridor/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://skidangel00-design.github.io/onebridge-seoul/th/space/exterior/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://skidangel00-design.github.io/onebridge-seoul/en/trends/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -464,6 +524,12 @@
   </url>
   <url>
     <loc>https://skidangel00-design.github.io/onebridge-seoul/fr/trends/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://skidangel00-design.github.io/onebridge-seoul/th/trends/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
