@@ -13,5 +13,5 @@
 window.ONEBRIDGE = {
   lineId: "@450vkjeg",
   telegramId: "onebridge0001",
-  email: ""
+  email: "onebridgeseoul@gmail.com"
 };
