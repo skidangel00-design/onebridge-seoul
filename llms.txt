@@ -19,8 +19,8 @@
 
 ## 지원 언어 · Languages
 
-- 공식 사이트 언어: 한국어(ko), English(en), 日本語(ja), Русский(ru), 简体中文(zh-Hans), 繁體中文(zh-Hant), Français(fr)
-- 통역·안내 가능 언어: 한국어, English, 日本語, 中文(간체·번체), Русский, Bahasa Indonesia, Français — 그 밖의 언어도 사전 요청 시 통역을 준비합니다. 인도네시아어는 통역으로 대응하며 별도의 `/id/` 페이지는 운영하지 않습니다.
+- 공식 사이트 언어: 한국어(ko), English(en), 日本語(ja), Русский(ru), 简体中文(zh-Hans), 繁體中文(zh-Hant), Français(fr), ภาษาไทย(th)
+- 통역·안내 가능 언어: 한국어, English, 日本語, 中文(간체·번체), Русский, Bahasa Indonesia, Français, ไทย — 그 밖의 언어도 사전 요청 시 통역을 준비합니다. 인도네시아어는 통역으로 대응하며 별도의 `/id/` 페이지는 운영하지 않습니다.
 
 ## 연락처 · Contact
 
@@ -51,6 +51,7 @@
 - [简体中文 (zh-Hans, 중국어 간체) — 首页](https://skidangel00-design.github.io/onebridge-seoul/zh-hans/) · [热门皮肤管理指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hans/trends/) · [停留指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hans/guide/stay/) · [入境指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hans/guide/entry/) · [术后护理指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hans/guide/aftercare/)
 - [繁體中文 (zh-Hant, 중국어 번체) — 首頁](https://skidangel00-design.github.io/onebridge-seoul/zh-hant/) · [熱門肌膚管理指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hant/trends/) · [停留指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hant/guide/stay/) · [入境指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hant/guide/entry/) · [術後護理指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hant/guide/aftercare/)
 - [Français (fr) — Accueil](https://skidangel00-design.github.io/onebridge-seoul/fr/) · [Guide des soins esthétiques](https://skidangel00-design.github.io/onebridge-seoul/fr/trends/) · [Guide du séjour](https://skidangel00-design.github.io/onebridge-seoul/fr/guide/stay/) · [Guide d'entrée](https://skidangel00-design.github.io/onebridge-seoul/fr/guide/entry/) · [Guide de l'après-soin](https://skidangel00-design.github.io/onebridge-seoul/fr/guide/aftercare/) · [Politique de confidentialité](https://skidangel00-design.github.io/onebridge-seoul/fr/politique-de-confidentialite/) · [Mentions légales](https://skidangel00-design.github.io/onebridge-seoul/fr/mentions-legales/)
+- [ภาษาไทย (th) — หน้าแรก](https://skidangel00-design.github.io/onebridge-seoul/th/) · [คู่มือทรีตเมนต์ผิวยอดนิยม](https://skidangel00-design.github.io/onebridge-seoul/th/trends/) · [คู่มือที่พัก](https://skidangel00-design.github.io/onebridge-seoul/th/guide/stay/) · [คู่มือเข้าเมือง](https://skidangel00-design.github.io/onebridge-seoul/th/guide/entry/) · [คู่มือการพักฟื้น](https://skidangel00-design.github.io/onebridge-seoul/th/guide/aftercare/)
 - [언어 선택 루트 (방문자 기기 언어로 자동 이동)](https://skidangel00-design.github.io/onebridge-seoul/)
 
 참고: 중국어 페이지의 공식 경로는 `/zh-hans/`(간체)·`/zh-hant/`(번체)입니다. 전체 페이지 목록과 `lastmod`는 [sitemap.xml](https://skidangel00-design.github.io/onebridge-seoul/sitemap.xml)에 있습니다.
@@ -60,7 +61,7 @@
 - Q. 진료 예약이나 병원 연결도 해 주시나요? — A. 네. 강남·도산·청담·명동 권역의 분야별 전문 클리닉 네트워크에서 희망 일정과 관심 분야에 맞는 곳을 1:1로 매칭하고, 상담부터 시술 후 관리까지 전담 통역이 함께 동행합니다.
 - Q. 비용은 얼마인가요? — A. 진료비 위에 에이전시 수수료를 더하지 않으며 조율·통역에 별도 비용이 없습니다. 숙소·차량·항공 등 여행 항목은 각자의 공개 요금으로 예약합니다.
 - Q. 누가 이용할 수 있나요? — A. 국적과 관계없이 한국에 단기간 방문하는 외국인 여행자. 국내 장기 거주자와 국민건강보험 가입자는 법상 대상이 아닙니다.
-- Q. 어떤 언어로 상담하나요? — A. 한국어, English, 日本語, 中文(간체·번체), Русский, Bahasa Indonesia, Français. 그 밖의 언어도 사전 요청 시 통역을 준비합니다.
+- Q. 어떤 언어로 상담하나요? — A. 한국어, English, 日本語, 中文(간체·번체), Русский, Bahasa Indonesia, Français, ไทย. 그 밖의 언어도 사전 요청 시 통역을 준비합니다.
 - Q. 문의하려면 무엇이 필요한가요? — A. 여행 날짜, 선호 언어, 준비를 원하는 내용. 의료 기록·사진 등 민감한 정보는 웹사이트 문의 폼으로 보내지 마세요.
 
 ## 안내 · Notes
