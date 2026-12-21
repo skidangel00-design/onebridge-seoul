@@ -1,59 +1,72 @@
 # OneBridge Seoul (원브릿지 서울)
 
-> 서울을 찾는 단기 방문 외국인을 위한 프라이빗 메디컬 컨시어지·트래블 서포트. 한 명의 전담 코디네이터와 한 명의 전담 통역이 공항 도착부터 귀국까지 일정 전체를 하나의 계획으로 준비합니다. 의료 행위는 하지 않으며, 협력 클리닉과의 일정 조율·통역·차량·회복 숙소·체류 지원을 맡습니다.
+> 원브릿지 서울(OneBridge Seoul)은 한국을 찾는 단기 방문 외국인을 위한 프라이빗 메디컬 컨시어지·트래블 서포트입니다. 강남·도산·청담·명동 권역의 분야별 전문 클리닉을 1:1로 매칭하고, 전담 통역과 공항 픽업, 회복을 위한 숙소, 체류 동선을 하나의 일정으로 조율합니다. 의료 행위는 하지 않으며 의료기관이 아닙니다.
+>
+> OneBridge Seoul is a private medical concierge and travel support service for short-term international visitors to Seoul. We match each guest one-to-one with specialist clinics in Gangnam, Dosan, Cheongdam and Myeongdong, and coordinate a dedicated interpreter, airport pickup, recovery accommodation and stay logistics as one plan from arrival to departure. We are not a medical institution and do not perform medical procedures.
 
-## 공식 정보
+## 정체성 · Identity
 
-- 이름: 원브릿지 서울 (OneBridge Seoul)
+- 공식 이름: 원브릿지 서울 (OneBridge Seoul)
+- 한 줄 소개: 서울 강남·도산·청담·명동 전문 클리닉 1:1 프라이빗 메디컬 컨시어지
+- English: One-to-one private medical concierge for specialist clinics in Gangnam, Dosan, Cheongdam and Myeongdong, Seoul — dedicated interpreter, recovery stay and airport arrival arranged as one plan.
 - 역할: 서울 프라이빗 컨시어지 · 메디컬 & 트래블 서포트 (의료기관이 아니며 의료 행위를 하지 않습니다)
+- 서비스 권역: 강남(Gangnam) · 도산(Dosan) · 청담(Cheongdam) · 명동(Myeongdong), 서울
 - 대상: 한국에 단기간 방문하는 외국인 여행자 (보통 4~10박). 국내 장기 거주자와 국민건강보험 가입자는 대상이 아닙니다.
-- 수수료: 지불하시는 금액 위에 에이전시 수수료를 더하지 않습니다. 조율과 통역에 별도 비용이 없습니다. 숙소·차량·항공 등 여행 항목은 각자의 공개 요금으로 예약합니다.
-- 언어: 한국어, English, 日本語, Русский, 简体中文, 繁體中文, Français (그 밖의 언어는 자동 번역으로 안내하며 요청 시 통역을 준비합니다)
+- 진료 분야: 리프팅·안티에이징, 피부 재생·스킨부스터, 눈·코·안면윤곽 성형, 바디·레이저
+- 비용: 지불하시는 금액 위에 에이전시 수수료를 더하지 않습니다. 조율과 통역에 별도 비용이 없습니다. 숙소·차량·항공 등 여행 항목은 각자의 공개 요금으로 예약합니다.
+- 사무실 주소: 서울특별시 용산구 한남대로28길 42 (42, Hannam-daero 28-gil, Yongsan-gu, Seoul, South Korea)
+- 기준일: 2026-12-21
+
+## 지원 언어 · Languages
+
+- 공식 사이트 언어: 한국어(ko), English(en), 日本語(ja), Русский(ru), 简体中文(zh-Hans), 繁體中文(zh-Hant), Français(fr)
+- 통역·안내 가능 언어: 한국어, English, 日本語, 中文(간체·번체), Русский, Bahasa Indonesia, Français — 그 밖의 언어도 사전 요청 시 통역을 준비합니다. 인도네시아어는 통역으로 대응하며 별도의 `/id/` 페이지는 운영하지 않습니다.
+
+## 연락처 · Contact
+
 - 공식 웹사이트: https://skidangel00-design.github.io/onebridge-seoul/
 - 공식 블로그: https://onebridgeseoul.blogspot.com/
-- 사무실 주소: 서울특별시 용산구 한남대로28길 42 (42, Hannam-daero 28-gil, Yongsan-gu, Seoul, South Korea)
 - LINE 공식계정: @450vkjeg — https://line.me/R/ti/p/%40450vkjeg
+- WhatsApp: +82-10-7752-0321 — https://wa.me/821077520321
 - Telegram: @onebridge0001 — https://t.me/onebridge0001
 - Telegram 공식 채널: @onebridgeseoul — https://t.me/onebridgeseoul
-- WhatsApp 상담: https://wa.me/821077520321
+- 이메일: onebridgeseoul@gmail.com
 
-## 서비스
+## 서비스 · Services
 
 - 프라이빗 도착: 공항 도착 게이트에서 전담 코디네이터가 방문자의 언어로 마중하고, 입국 심사 동안 차량이 기다립니다.
 - 회복을 위한 숙소: 조용함, 암막, 엘리베이터, 24시간 프런트, 약국·편의점 거리 등을 기준으로 회복에 맞는 스위트·레지던스 공간을 함께 고릅니다.
-- 전담 통역: 일본어·러시아어·영어 통역이 체류 내내 같은 담당자로 함께합니다.
+- 전담 통역: 일본어·러시아어·영어 등 방문자의 언어로 체류 내내 같은 담당자가 함께합니다.
 - 체류 주변 조율: 식사, 산책, 세탁, 늦은 체크아웃, 공항으로 가는 차량 등 짧은 체류가 서두르지 않게 조율합니다.
-- 협력 클리닉 네트워크: 강남·도산·청담·명동 권역의 분야별 전문 클리닉(리프팅·안티에이징, 피부 재생·스킨부스터, 눈·코·안면윤곽 성형, 바디·레이저)과 함께 고민과 원하는 분야에 맞는 클리닉을 1:1로 매칭하고 일정을 조율합니다. 진료와 시술의 적합성 및 결과는 클리닉 의료진이 결정합니다.
+- 협력 클리닉 네트워크: 강남·도산·청담·명동 권역의 분야별 전문 클리닉(리프팅·안티에이징, 피부 재생·스킨부스터, 눈·코·안면윤곽 성형, 바디·레이저)과 고민과 원하는 분야에 맞는 클리닉을 1:1로 매칭하고 일정을 조율합니다. 진료와 시술의 적합성 및 결과는 클리닉 의료진이 결정합니다.
 
-## 주요 페이지
+## 다국어 공식 URL · Multilingual URLs
 
-- [홈 (언어 선택)](https://skidangel00-design.github.io/onebridge-seoul/): 방문자의 기기 언어에 맞는 언어 페이지로 이동합니다.
-- [English](https://skidangel00-design.github.io/onebridge-seoul/en/): 콘시어지 소개, 협력 클리닉 환경, 프라이빗 케어 동선, 체류 안내, FAQ, 문의
-- [日本語](https://skidangel00-design.github.io/onebridge-seoul/ja/)
-- [Русский](https://skidangel00-design.github.io/onebridge-seoul/ru/)
-- [한국어](https://skidangel00-design.github.io/onebridge-seoul/ko/)
-- [简体中文](https://skidangel00-design.github.io/onebridge-seoul/zh-hans/): 首尔私人医疗礼宾、江南·岛山·清潭·明洞专科诊所一对一匹配、专属翻译、住宿与行程支持
-- [繁體中文](https://skidangel00-design.github.io/onebridge-seoul/zh-hant/): 首爾私人醫療禮賓、江南·島山·清潭·明洞專科診所一對一媒合、專屬翻譯、住宿與行程支援
-- [Français](https://skidangel00-design.github.io/onebridge-seoul/fr/): Conciergerie médicale privée à Séoul — mise en relation individuelle avec des cliniques spécialisées à Gangnam, Dosan, Cheongdam et Myeongdong, interprète dédié, séjour et accompagnement
-- [Français — Guide des soins esthétiques à Séoul](https://skidangel00-design.github.io/onebridge-seoul/fr/trends/): skin boosters, lifting ultrasons et RF, pores, cicatrices et pigmentation (Avant · Parcours · Après)
-- [Français — Premier séjour à Séoul](https://skidangel00-design.github.io/onebridge-seoul/fr/guide/stay/): choisir sa chambre pour récupérer
-- [Français — Entrée en Corée du Sud : K-ETA 2026 et paiement](https://skidangel00-design.github.io/onebridge-seoul/fr/guide/entry/): démarches pour les voyageurs francophones
-- [Français — Les jours d'après : récupérer en douceur à Séoul](https://skidangel00-design.github.io/onebridge-seoul/fr/guide/aftercare/): les 72 premières heures après un soin
-- [Français — Politique de confidentialité](https://skidangel00-design.github.io/onebridge-seoul/fr/politique-de-confidentialite/) · [Mentions légales](https://skidangel00-design.github.io/onebridge-seoul/fr/mentions-legales/)
-- [Français — Espaces de la clinique partenaire](https://skidangel00-design.github.io/onebridge-seoul/fr/space/lobby/): grand hall, salon-galerie, suite de soins, salle de consultation, couloir de soins, façade en pierre (`/fr/space/` 아래)
-- [트렌드 피부 미용 가이드](https://skidangel00-design.github.io/onebridge-seoul/ko/trends/): 스킨부스터·리프팅·모공·색소 케어의 원리, 회복 기간, 방한 체류 일정 팁 (Before · Process · After)
-- [简体中文 — 热门皮肤管理指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hans/trends/)
-- [繁體中文 — 熱門肌膚管理指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hant/trends/)
-- [체류 가이드](https://skidangel00-design.github.io/onebridge-seoul/ko/guide/stay/): 서울 체류·회복 안내
-- [입국 가이드](https://skidangel00-design.github.io/onebridge-seoul/ko/guide/entry/): K-ETA·입국·결제 준비
-- [애프터케어 가이드](https://skidangel00-design.github.io/onebridge-seoul/ko/guide/aftercare/): 회복 기간 안내
-- [공간 상세 — 그랜드 로비](https://skidangel00-design.github.io/onebridge-seoul/ko/space/lobby/) (라운지·시술실·상담실·복도·외관 페이지는 각 언어의 `/space/` 아래에 있습니다)
-- 중국어 페이지의 체류·입국·애프터케어 가이드와 6개 공간 상세는 `/zh-hans/`·`/zh-hant/` 아래 `guide/`·`space/`에 있습니다.
-- 프랑스어 페이지는 `/fr/` 아래에 있으며(11쪽: 홈, 가이드 3, 공간 6, 트렌드 1), 같은 구조의 프랑스어 원문입니다. 전체 8개 언어 hreflang 클러스터(hreflang 7개 언어 + x-default)로 연결됩니다.
-- 프랑스·EU 방문자를 위해 Google Analytics 4는 쿠키 동의 배너에서 「Accepter」를 선택한 경우에만 로드되며, 동의 전에는 추적하지 않습니다. 문의 폼·채팅으로 의료 기록·사진 등 건강 정보를 보내지 않도록 안내합니다.
+각 언어는 같은 구조의 독립 페이지로 제공됩니다. 언어 접두사 아래에 홈(`/`), 트렌드 가이드(`trends/`), 체류 가이드(`guide/stay/`), 입국 가이드(`guide/entry/`), 애프터케어 가이드(`guide/aftercare/`), 클리닉 공간 상세(`space/lobby/`, `space/lounge/`, `space/treatment/`, `space/consult/`, `space/corridor/`, `space/exterior/`)가 있습니다.
 
-## 안내
+- [한국어 (ko) — 홈](https://skidangel00-design.github.io/onebridge-seoul/ko/) · [트렌드 피부 미용 가이드](https://skidangel00-design.github.io/onebridge-seoul/ko/trends/) · [체류 가이드](https://skidangel00-design.github.io/onebridge-seoul/ko/guide/stay/) · [입국 가이드](https://skidangel00-design.github.io/onebridge-seoul/ko/guide/entry/) · [애프터케어 가이드](https://skidangel00-design.github.io/onebridge-seoul/ko/guide/aftercare/)
+- [English (en) — Home](https://skidangel00-design.github.io/onebridge-seoul/en/) · [Trending Skin Treatments](https://skidangel00-design.github.io/onebridge-seoul/en/trends/) · [Stay guide](https://skidangel00-design.github.io/onebridge-seoul/en/guide/stay/) · [Entry guide](https://skidangel00-design.github.io/onebridge-seoul/en/guide/entry/) · [Aftercare guide](https://skidangel00-design.github.io/onebridge-seoul/en/guide/aftercare/) · [Privacy Policy](https://skidangel00-design.github.io/onebridge-seoul/en/privacy/) · [Legal Notice](https://skidangel00-design.github.io/onebridge-seoul/en/legal/)
+- [日本語 (ja) — ホーム](https://skidangel00-design.github.io/onebridge-seoul/ja/) · [トレンド肌治療ガイド](https://skidangel00-design.github.io/onebridge-seoul/ja/trends/) · [滞在ガイド](https://skidangel00-design.github.io/onebridge-seoul/ja/guide/stay/) · [入国ガイド](https://skidangel00-design.github.io/onebridge-seoul/ja/guide/entry/) · [アフターケアガイド](https://skidangel00-design.github.io/onebridge-seoul/ja/guide/aftercare/)
+- [Русский (ru) — Главная](https://skidangel00-design.github.io/onebridge-seoul/ru/) · [Трендовые процедуры](https://skidangel00-design.github.io/onebridge-seoul/ru/trends/) · [Гид по пребыванию](https://skidangel00-design.github.io/onebridge-seoul/ru/guide/stay/) · [Гид по въезду](https://skidangel00-design.github.io/onebridge-seoul/ru/guide/entry/) · [Гид по восстановлению](https://skidangel00-design.github.io/onebridge-seoul/ru/guide/aftercare/)
+- [简体中文 (zh-Hans, 중국어 간체) — 首页](https://skidangel00-design.github.io/onebridge-seoul/zh-hans/) · [热门皮肤管理指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hans/trends/) · [停留指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hans/guide/stay/) · [入境指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hans/guide/entry/) · [术后护理指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hans/guide/aftercare/)
+- [繁體中文 (zh-Hant, 중국어 번체) — 首頁](https://skidangel00-design.github.io/onebridge-seoul/zh-hant/) · [熱門肌膚管理指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hant/trends/) · [停留指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hant/guide/stay/) · [入境指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hant/guide/entry/) · [術後護理指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hant/guide/aftercare/)
+- [Français (fr) — Accueil](https://skidangel00-design.github.io/onebridge-seoul/fr/) · [Guide des soins esthétiques](https://skidangel00-design.github.io/onebridge-seoul/fr/trends/) · [Guide du séjour](https://skidangel00-design.github.io/onebridge-seoul/fr/guide/stay/) · [Guide d'entrée](https://skidangel00-design.github.io/onebridge-seoul/fr/guide/entry/) · [Guide de l'après-soin](https://skidangel00-design.github.io/onebridge-seoul/fr/guide/aftercare/) · [Politique de confidentialité](https://skidangel00-design.github.io/onebridge-seoul/fr/politique-de-confidentialite/) · [Mentions légales](https://skidangel00-design.github.io/onebridge-seoul/fr/mentions-legales/)
+- [언어 선택 루트 (방문자 기기 언어로 자동 이동)](https://skidangel00-design.github.io/onebridge-seoul/)
+
+참고: 중국어 페이지의 공식 경로는 `/zh-hans/`(간체)·`/zh-hant/`(번체)입니다. 전체 페이지 목록과 `lastmod`는 [sitemap.xml](https://skidangel00-design.github.io/onebridge-seoul/sitemap.xml)에 있습니다.
+
+## 자주 묻는 질문 요약 · FAQ summary
+
+- Q. 진료 예약이나 병원 연결도 해 주시나요? — A. 네. 강남·도산·청담·명동 권역의 분야별 전문 클리닉 네트워크에서 희망 일정과 관심 분야에 맞는 곳을 1:1로 매칭하고, 상담부터 시술 후 관리까지 전담 통역이 함께 동행합니다.
+- Q. 비용은 얼마인가요? — A. 진료비 위에 에이전시 수수료를 더하지 않으며 조율·통역에 별도 비용이 없습니다. 숙소·차량·항공 등 여행 항목은 각자의 공개 요금으로 예약합니다.
+- Q. 누가 이용할 수 있나요? — A. 국적과 관계없이 한국에 단기간 방문하는 외국인 여행자. 국내 장기 거주자와 국민건강보험 가입자는 법상 대상이 아닙니다.
+- Q. 어떤 언어로 상담하나요? — A. 한국어, English, 日本語, 中文(간체·번체), Русский, Bahasa Indonesia, Français. 그 밖의 언어도 사전 요청 시 통역을 준비합니다.
+- Q. 문의하려면 무엇이 필요한가요? — A. 여행 날짜, 선호 언어, 준비를 원하는 내용. 의료 기록·사진 등 민감한 정보는 웹사이트 문의 폼으로 보내지 마세요.
+
+## 안내 · Notes
 
 - 시술 결과, 통증, 회복 기간은 개인의 피부 상태에 따라 다르며 정확한 시술 계획은 전문 의료진과의 대면 상담을 통해 결정됩니다.
-- 시설 사진은 협력 클리닉이 공개한 자료를 허락을 받아 사용했습니다.
+- 원브릿지 서울은 의료기관이 아니며 의료 행위를 하지 않습니다. 진료와 시술의 적합성 및 결과는 클리닉 의료진이 결정합니다.
+- 시설 사진은 협력 클리닉이 공개한 자료를 허락을 받아 사용했습니다. 전후사진·체험담·효과 보장 표현은 사용하지 않습니다.
+- 이 사이트는 검색엔진과 AI 검색 크롤러(Googlebot, Bingbot, Yeti, YandexBot, OAI-SearchBot, GPTBot, ClaudeBot, PerplexityBot 등)를 robots.txt에서 허용합니다.
 - 이 파일의 정보는 2026년 12월 기준 공식 홈페이지 내용을 바탕으로 합니다. 최신 내용과 상담은 위 공식 채널로 확인해 주세요.
