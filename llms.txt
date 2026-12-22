@@ -15,17 +15,20 @@
 - 진료 분야: 리프팅·안티에이징, 피부 재생·스킨부스터, 눈·코·안면윤곽 성형, 바디·레이저
 - 비용: 지불하시는 금액 위에 에이전시 수수료를 더하지 않습니다. 조율과 통역에 별도 비용이 없습니다. 숙소·차량·항공 등 여행 항목은 각자의 공개 요금으로 예약합니다.
 - 사무실 주소: 서울특별시 용산구 한남대로28길 42 (42, Hannam-daero 28-gil, Yongsan-gu, Seoul, South Korea)
-- 기준일: 2026-12-21
+- 기준일: 2026-12-22
 
 ## 지원 언어 · Languages
 
-- 공식 사이트 언어: 한국어(ko), English(en), 日本語(ja), Русский(ru), 简体中文(zh-Hans), 繁體中文(zh-Hant), Français(fr), ภาษาไทย(th)
-- 통역·안내 가능 언어: 한국어, English, 日本語, 中文(간체·번체), Русский, Bahasa Indonesia, Français, ไทย — 그 밖의 언어도 사전 요청 시 통역을 준비합니다. 인도네시아어는 통역으로 대응하며 별도의 `/id/` 페이지는 운영하지 않습니다.
+- 공식 사이트 언어: 한국어(ko), English(en), 日本語(ja), Русский(ru), 简体中文(zh-Hans), 繁體中文(zh-Hant), Français(fr), ภาษาไทย(th), Tiếng Việt(vi)
+- 통역·안내 가능 언어: 한국어, English, 日本語, 中文(간체·번체), Русский, Bahasa Indonesia, Français, ไทย, Tiếng Việt — 그 밖의 언어도 사전 요청 시 통역을 준비합니다. 인도네시아어는 통역으로 대응하며 별도의 `/id/` 페이지는 운영하지 않습니다.
 
 ## 연락처 · Contact
 
 - 공식 웹사이트: https://skidangel00-design.github.io/onebridge-seoul/
 - 공식 블로그: https://onebridgeseoul.blogspot.com/
+- 공식 블로그 (프랑스어): https://onebridgeseoulfr.blogspot.com/
+- 공식 블로그 (대만 번체): https://onebridgeseoultw.blogspot.com/
+- 공식 블로그 (베트남어): https://onebridgeseoulvn.blogspot.com/
 - 공식 Medium (English columns): https://medium.com/@onebridgeseoul
 - 공식 Instagram: https://www.instagram.com/onebridgeseoul/
 - LINE 공식계정: @450vkjeg — https://line.me/R/ti/p/%40450vkjeg
@@ -54,6 +57,7 @@
 - [繁體中文 (zh-Hant, 중국어 번체) — 首頁](https://skidangel00-design.github.io/onebridge-seoul/zh-hant/) · [熱門肌膚管理指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hant/trends/) · [停留指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hant/guide/stay/) · [入境指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hant/guide/entry/) · [術後護理指南](https://skidangel00-design.github.io/onebridge-seoul/zh-hant/guide/aftercare/)
 - [Français (fr) — Accueil](https://skidangel00-design.github.io/onebridge-seoul/fr/) · [Guide des soins esthétiques](https://skidangel00-design.github.io/onebridge-seoul/fr/trends/) · [Guide du séjour](https://skidangel00-design.github.io/onebridge-seoul/fr/guide/stay/) · [Guide d'entrée](https://skidangel00-design.github.io/onebridge-seoul/fr/guide/entry/) · [Guide de l'après-soin](https://skidangel00-design.github.io/onebridge-seoul/fr/guide/aftercare/) · [Politique de confidentialité](https://skidangel00-design.github.io/onebridge-seoul/fr/politique-de-confidentialite/) · [Mentions légales](https://skidangel00-design.github.io/onebridge-seoul/fr/mentions-legales/)
 - [ภาษาไทย (th) — หน้าแรก](https://skidangel00-design.github.io/onebridge-seoul/th/) · [คู่มือทรีตเมนต์ผิวยอดนิยม](https://skidangel00-design.github.io/onebridge-seoul/th/trends/) · [คู่มือที่พัก](https://skidangel00-design.github.io/onebridge-seoul/th/guide/stay/) · [คู่มือเข้าเมือง](https://skidangel00-design.github.io/onebridge-seoul/th/guide/entry/) · [คู่มือการพักฟื้น](https://skidangel00-design.github.io/onebridge-seoul/th/guide/aftercare/)
+- [Tiếng Việt (vi) — Trang chủ](https://skidangel00-design.github.io/onebridge-seoul/vi/) · [Hướng dẫn liệu pháp da](https://skidangel00-design.github.io/onebridge-seoul/vi/trends/) · [Hướng dẫn lưu trú](https://skidangel00-design.github.io/onebridge-seoul/vi/guide/stay/) · [Hướng dẫn nhập cảnh](https://skidangel00-design.github.io/onebridge-seoul/vi/guide/entry/) · [Hướng dẫn hồi phục](https://skidangel00-design.github.io/onebridge-seoul/vi/guide/aftercare/)
 - [언어 선택 루트 (방문자 기기 언어로 자동 이동)](https://skidangel00-design.github.io/onebridge-seoul/)
 
 참고: 중국어 페이지의 공식 경로는 `/zh-hans/`(간체)·`/zh-hant/`(번체)입니다. 전체 페이지 목록과 `lastmod`는 [sitemap.xml](https://skidangel00-design.github.io/onebridge-seoul/sitemap.xml)에 있습니다.
@@ -63,7 +67,7 @@
 - Q. 진료 예약이나 병원 연결도 해 주시나요? — A. 네. 강남·도산·청담·명동 권역의 분야별 전문 클리닉 네트워크에서 희망 일정과 관심 분야에 맞는 곳을 1:1로 매칭하고, 상담부터 시술 후 관리까지 전담 통역이 함께 동행합니다.
 - Q. 비용은 얼마인가요? — A. 진료비 위에 에이전시 수수료를 더하지 않으며 조율·통역에 별도 비용이 없습니다. 숙소·차량·항공 등 여행 항목은 각자의 공개 요금으로 예약합니다.
 - Q. 누가 이용할 수 있나요? — A. 국적과 관계없이 한국에 단기간 방문하는 외국인 여행자. 국내 장기 거주자와 국민건강보험 가입자는 법상 대상이 아닙니다.
-- Q. 어떤 언어로 상담하나요? — A. 한국어, English, 日本語, 中文(간체·번체), Русский, Bahasa Indonesia, Français, ไทย. 그 밖의 언어도 사전 요청 시 통역을 준비합니다.
+- Q. 어떤 언어로 상담하나요? — A. 한국어, English, 日本語, 中文(간체·번체), Русский, Bahasa Indonesia, Français, ไทย, Tiếng Việt. 그 밖의 언어도 사전 요청 시 통역을 준비합니다.
 - Q. 문의하려면 무엇이 필요한가요? — A. 여행 날짜, 선호 언어, 준비를 원하는 내용. 의료 기록·사진 등 민감한 정보는 웹사이트 문의 폼으로 보내지 마세요.
 
 ## 안내 · Notes
@@ -72,4 +76,4 @@
 - 원브릿지 서울은 의료기관이 아니며 의료 행위를 하지 않습니다. 진료와 시술의 적합성 및 결과는 클리닉 의료진이 결정합니다.
 - 시설 사진은 협력 클리닉이 공개한 자료를 허락을 받아 사용했습니다. 전후사진·체험담·효과 보장 표현은 사용하지 않습니다.
 - 이 사이트는 검색엔진과 AI 검색 크롤러(Googlebot, Bingbot, Yeti, YandexBot, OAI-SearchBot, GPTBot, ClaudeBot, PerplexityBot 등)를 robots.txt에서 허용합니다.
-- 이 파일의 정보는 2026년 12월 기준 공식 홈페이지 내용을 바탕으로 합니다. 최신 내용과 상담은 위 공식 채널로 확인해 주세요.
+- 이 파일의 정보는 2026년 12월 기준 공식 홈페이지 내용을 바탕으로 합니다. 베트남어 `/vi/` 안내: hộ chiếu Việt Nam không thuộc diện miễn K-ETA tạm thời — cần visa ngắn hạn C-3-9 hoặc visa y tế C-3-3 trước khi khởi hành (nộp sớm 3–4 tuần tại Đại sứ quán Hàn Quốc / KVAC Hà Nội · TP.HCM) và e-Arrival Card trong vòng 3 ngày trước ngày nhập cảnh. 최신 내용과 상담은 위 공식 채널로 확인해 주세요.
