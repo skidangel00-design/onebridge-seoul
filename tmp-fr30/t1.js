@@ -1,1 +1,0 @@
-window.__T1="ok-script-tag";
